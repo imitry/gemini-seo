@@ -50,27 +50,27 @@
 ### NewsArticle Schema Example
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "NewsArticle",
+  "&#64;context": "https://schema.org",
+  "&#64;type": "NewsArticle",
   "headline": "Article Headline",
   "datePublished": "2026-02-07T10:00:00Z",
   "dateModified": "2026-02-07T14:30:00Z",
   "author": {
-    "@type": "Person",
+    "&#64;type": "Person",
     "name": "Author Name",
     "url": "https://example.com/authors/author-name"
   },
   "publisher": {
-    "@type": "Organization",
+    "&#64;type": "Organization",
     "name": "Publication Name",
     "logo": {
-      "@type": "ImageObject",
+      "&#64;type": "ImageObject",
       "url": "https://example.com/logo.png"
     }
   },
   "image": ["https://example.com/article-image.jpg"],
   "mainEntityOfPage": {
-    "@type": "WebPage",
+    "&#64;type": "WebPage",
     "@id": "https://example.com/article-url"
   }
 }

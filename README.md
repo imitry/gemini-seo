@@ -1,14 +1,14 @@
 <!-- Updated: 2026-02-08 -->
 
-![Claude SEO](screenshots/cover-image.jpeg)
+![Gemini SEO](screenshots/cover-image.jpeg)
 
-# Claude SEO
+# Gemini SEO
 
-Comprehensive SEO analysis skill for Claude Code. Covers technical SEO, on-page analysis, content quality (E-E-A-T), schema markup, image optimization, sitemap architecture, AI search optimization (GEO), and strategic planning.
+Comprehensive SEO analysis skill for Gemini CLI. Covers technical SEO, on-page analysis, content quality (E-E-A-T), schema markup, image optimization, sitemap architecture, AI search optimization (GEO), and strategic planning.
 
 ![SEO Command Demo](screenshots/seo-command-demo.gif)
 
-[![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://claude.ai/claude-code)
+[![Gemini CLI Skill](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://github.com/google/gemini-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Installation
@@ -16,27 +16,27 @@ Comprehensive SEO analysis skill for Claude Code. Covers technical SEO, on-page 
 ### One-Command Install (Unix/macOS/Linux)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/gemini-seo/main/install.sh | bash
 ```
 
 ### Manual Install
 
 ```bash
-git clone https://github.com/AgriciDaniel/claude-seo.git
-cd claude-seo
+git clone https://github.com/AgriciDaniel/gemini-seo.git
+cd gemini-seo
 ./install.sh
 ```
 
 ### Windows
 
 ```powershell
-irm https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/AgriciDaniel/gemini-seo/main/install.ps1 | iex
 ```
 
 ## Quick Start
 
 ```bash
-# Start Claude Code
+# Start Gemini CLI
 claude
 
 # Run a full site audit
@@ -156,8 +156,8 @@ New for 2026 - optimize for:
 ## Architecture
 
 ```
-~/.claude/skills/seo/         # Main skill
-~/.claude/skills/seo-*/       # Sub-skills (12 total)
+~/.gemini/skills/seo/         # Main skill
+~/.gemini/skills/seo-*/       # Sub-skills (12 total)
 ~/.claude/agents/seo-*.md     # Subagents (6 total)
 ```
 
@@ -181,13 +181,13 @@ See `schema/templates.json` for ready-to-use JSON-LD snippets.
 ## Requirements
 
 - Python 3.8+
-- Claude Code CLI
+- Gemini CLI CLI
 - Optional: Playwright for screenshots
 
 ## Uninstall
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/gemini-seo/main/uninstall.sh | bash
 ```
 
 ### MCP Integrations
@@ -212,4 +212,4 @@ Contributions welcome! Please read the guidelines in `docs/` before submitting P
 
 ---
 
-Built for Claude Code by [@AgriciDaniel](https://github.com/AgriciDaniel)
+Built for Gemini CLI by [@AgriciDaniel](https://github.com/AgriciDaniel)

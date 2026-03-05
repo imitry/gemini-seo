@@ -57,14 +57,14 @@
 ### ProfessionalService Schema Example
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "&#64;context": "https://schema.org",
+  "&#64;type": "ProfessionalService",
   "name": "Agency Name",
   "description": "What the agency does",
   "url": "https://example.com",
   "logo": "https://example.com/logo.png",
   "address": {
-    "@type": "PostalAddress",
+    "&#64;type": "PostalAddress",
     "streetAddress": "123 Agency St",
     "addressLocality": "City",
     "addressRegion": "State",
@@ -73,13 +73,13 @@
   "telephone": "+1-555-555-5555",
   "areaServed": "National",
   "hasOfferCatalog": {
-    "@type": "OfferCatalog",
+    "&#64;type": "OfferCatalog",
     "name": "Services",
     "itemListElement": [
       {
-        "@type": "Offer",
+        "&#64;type": "Offer",
         "itemOffered": {
-          "@type": "Service",
+          "&#64;type": "Service",
           "name": "Service 1"
         }
       }

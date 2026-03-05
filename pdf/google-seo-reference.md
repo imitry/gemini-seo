@@ -89,7 +89,7 @@ Measured at the 75th percentile of real user data (field data).
 
 - **JSON-LD is Google's preferred format** (over Microdata and RDFa)
 - Place JSON-LD in `<script type="application/ld+json">` tags in the `<head>` or `<body>`
-- Always include `@context` and `@type` properties
+- Always include `&#64;context` and `&#64;type` properties
 - **Required properties** must be present for rich result eligibility
 - **Recommended properties** improve rich result quality but aren't mandatory
 - Only mark up content that is visible on the page

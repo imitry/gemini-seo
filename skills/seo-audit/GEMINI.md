@@ -1,12 +1,3 @@
----
-name: seo-audit
-description: >
-  Full website SEO audit with parallel subagent delegation. Crawls up to 500
-  pages, detects business type, delegates to 6 specialists, generates health
-  score. Use when user says "audit", "full SEO check", "analyze my site",
-  or "website health check".
----
-
 # Full Website SEO Audit
 
 ## Process

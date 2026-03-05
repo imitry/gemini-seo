@@ -65,25 +65,25 @@
 ### Product Schema Example
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "Product",
+  "&#64;context": "https://schema.org",
+  "&#64;type": "Product",
   "name": "Product Name",
   "image": ["https://example.com/product.jpg"],
   "description": "Product description",
   "sku": "SKU123",
   "brand": {
-    "@type": "Brand",
+    "&#64;type": "Brand",
     "name": "Brand Name"
   },
   "offers": {
-    "@type": "Offer",
+    "&#64;type": "Offer",
     "price": "99.99",
     "priceCurrency": "USD",
     "availability": "https://schema.org/InStock",
     "url": "https://example.com/product"
   },
   "aggregateRating": {
-    "@type": "AggregateRating",
+    "&#64;type": "AggregateRating",
     "ratingValue": "4.5",
     "reviewCount": "42"
   }

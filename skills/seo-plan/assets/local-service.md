@@ -68,11 +68,11 @@
 ### LocalBusiness Schema Example
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "&#64;context": "https://schema.org",
+  "&#64;type": "LocalBusiness",
   "name": "Business Name",
   "address": {
-    "@type": "PostalAddress",
+    "&#64;type": "PostalAddress",
     "streetAddress": "123 Main St",
     "addressLocality": "City",
     "addressRegion": "State",
@@ -81,7 +81,7 @@
   "telephone": "+1-555-555-5555",
   "openingHours": "Mo-Fr 08:00-18:00",
   "geo": {
-    "@type": "GeoCoordinates",
+    "&#64;type": "GeoCoordinates",
     "latitude": "40.7128",
     "longitude": "-74.0060"
   },

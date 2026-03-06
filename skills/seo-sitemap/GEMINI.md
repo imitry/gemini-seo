@@ -1,11 +1,3 @@
----
-name: seo-sitemap
-description: >
-  Analyze existing XML sitemaps or generate new ones with industry templates.
-  Validates format, URLs, and structure. Use when user says "sitemap",
-  "generate sitemap", "sitemap issues", or "XML sitemap".
----
-
 # Sitemap Analysis & Generation
 
 ## Mode 1: Analyze Existing Sitemap

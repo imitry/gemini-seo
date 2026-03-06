@@ -193,7 +193,7 @@ cp /path/to/claude-seo/agents/*.md ~/.claude/agents/
 **Check:**
 
 1. Ensure placeholders are replaced
-2. Verify @context is `https://schema.org`
+2. Verify &#64;context is `https://schema.org`
 3. Check for deprecated types (HowTo, SpecialAnnouncement)
 4. Validate at [Google's Rich Results Test](https://search.google.com/test/rich-results)
 

@@ -26,15 +26,15 @@ When analyzing pages:
 
 ### Always Prefer:
 - JSON-LD format over Microdata or RDFa
-- `https://schema.org` as @context (not http)
+- `https://schema.org` as &#64;context (not http)
 - Absolute URLs (not relative)
 - ISO 8601 date format
 
 ## Validation Checklist
 
 For any schema block, verify:
-1. ✅ @context is "https://schema.org"
-2. ✅ @type is valid and not deprecated
+1. ✅ &#64;context is "https://schema.org"
+2. ✅ &#64;type is valid and not deprecated
 3. ✅ All required properties present
 4. ✅ Property values match expected types
 5. ✅ No placeholder text (e.g., "[Business Name]")
